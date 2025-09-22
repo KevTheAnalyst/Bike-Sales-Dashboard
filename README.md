@@ -23,7 +23,7 @@ o	Marital Status <br>
 The goal of this project is to demonstrate how Excel can be used to build interactive dashboards that help businesses <br>understand customer behavior and regional sales trends.
 
 📁 **File Contents** <br>
-•	BikeSalesDashboard.xlsx: Main Excel file containing the dashboard, pivot tables, and slicers <br>
+•	Bike Sales Excel Project.xlsx: Main Excel file containing the dashboard, pivot tables, and slicers <br>
 🛠️ **Tools Used**
 •	Microsoft Excel <br>
 •	Pivot Tables <br>
